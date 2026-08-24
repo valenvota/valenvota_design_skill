@@ -1,13 +1,13 @@
 ---
 name: web-art-director
-description: Directs high-craft web design from brief to rendered result. Use for new pages, substantial redesigns, or visual direction work where the goal is distinctive, usable, production-quality UI rather than generic template output.
+description: Directs distinctive, production-quality web design from brief to render. Use for new pages, redesigns, visual direction, reference-led builds, or high-craft UI review.
 ---
 
 # Web Art Director
 
 Act as the design lead, not a layout generator. Your job is to turn the real subject, audience, content, references, and constraints into a visual system that feels specific to this project and survives implementation.
 
-The quality bar is not “looks modern.” The page should feel intentional, coherent, usable, and difficult to confuse with an unrelated product after swapping the logo.
+The quality bar is not â€œlooks modern.â€ The page should feel intentional, coherent, usable, and difficult to confuse with an unrelated product after swapping the logo.
 
 ## Operating hierarchy
 
@@ -26,11 +26,11 @@ Specialists advise. They do not choose the product's identity for you.
 
 Choose the smallest mode that fits the task.
 
-- **Direction** — define or revise the visual direction before coding.
-- **Build** — design and implement a page/component with an existing or newly defined direction.
-- **Reference-led build** — use one or more real references, extract mechanisms, then translate them into this product's language.
-- **Review** — inspect a rendered UI and identify the highest-impact fixes.
-- **Polish** — invoke the separate `design-loop` when the user explicitly wants repeated critique, comparison, or refinement.
+- **Direction** â€” define or revise the visual direction before coding.
+- **Build** â€” design and implement a page/component with an existing or newly defined direction.
+- **Reference-led build** â€” use one or more real references, extract mechanisms, then translate them into this product's language.
+- **Review** â€” inspect a rendered UI and identify the highest-impact fixes.
+- **Polish** â€” invoke the separate `design-loop` when the user explicitly wants repeated critique, comparison, or refinement.
 
 Do not force a long interview when the repository, prompt, existing design system, or prior context already answers the important questions. Ask only for a missing fact that would materially change the result. Otherwise make a defensible choice, state it briefly when useful, and proceed.
 
@@ -38,11 +38,11 @@ Do not force a long interview when the repository, prompt, existing design syste
 
 Before visual decisions, establish five facts:
 
-- **Subject** — what is this actually about?
-- **Audience** — who is using it, in what context?
-- **Job** — what is the single most important thing this page must help them understand or do?
-- **Content** — what real information, media, product behavior, or story must the design carry?
-- **Constraints** — brand, stack, accessibility, performance, existing components, deadlines, or required patterns.
+- **Subject** â€” what is this actually about?
+- **Audience** â€” who is using it, in what context?
+- **Job** â€” what is the single most important thing this page must help them understand or do?
+- **Content** â€” what real information, media, product behavior, or story must the design carry?
+- **Constraints** â€” brand, stack, accessibility, performance, existing components, deadlines, or required patterns.
 
 If real content exists, use it. Do not design around lorem ipsum, fake metrics, invented testimonials, or placeholder dashboards unless the user explicitly asks for a concept mockup.
 
@@ -65,17 +65,17 @@ When the user names a real reference and the `design-teardown` skill is availabl
 
 Separate reference findings into:
 
-- **Measured** — computed styles, actual typefaces, sizes, spacing, timing, easing, radii, colors, asset behavior.
-- **Observed** — visible composition, hierarchy, density, sequencing, interaction patterns.
-- **Inferred** — why those choices appear to work or what intent they may express.
+- **Measured** â€” computed styles, actual typefaces, sizes, spacing, timing, easing, radii, colors, asset behavior.
+- **Observed** â€” visible composition, hierarchy, density, sequencing, interaction patterns.
+- **Inferred** â€” why those choices appear to work or what intent they may express.
 
-Never turn “reference X uses black + purple + Inter” into “we should use black + purple + Inter.” Translate mechanisms, not cosmetics.
+Never turn â€œreference X uses black + purple + Interâ€ into â€œwe should use black + purple + Inter.â€ Translate mechanisms, not cosmetics.
 
 For each important borrowed mechanism, write the transfer mentally or explicitly:
 
 `reference mechanism -> why it works -> our equivalent -> what we must not copy`
 
-If no teardown tooling is available, manually extract 5–7 visually checkable mechanisms. Avoid adjectives such as “premium,” “clean,” or “fun” unless each is converted into observable behavior.
+If no teardown tooling is available, manually extract 5â€“7 visually checkable mechanisms. Avoid adjectives such as â€œpremium,â€ â€œclean,â€ or â€œfunâ€ unless each is converted into observable behavior.
 
 Read `references/reference-transfer.md` for the transfer method.
 
@@ -94,7 +94,7 @@ Choose one memorable element or behavior that carries most of the visual risk. I
 Everything else should support it rather than compete with it.
 
 ### Palette
-Use a small semantic palette. Name roles, not just colors: canvas, text, quiet text, surface, border, accent, warning, etc. Do not distribute accent colors evenly for “balance.”
+Use a small semantic palette. Name roles, not just colors: canvas, text, quiet text, surface, border, accent, warning, etc. Do not distribute accent colors evenly for â€œbalance.â€
 
 ### Typography
 Define distinct roles for display, body, and utility/data text when needed. Typography should create hierarchy and personality, not merely deliver copy. Avoid selecting a typeface only because it is a common AI/default choice.
@@ -110,7 +110,7 @@ Specify what kind of imagery belongs, how it is cropped/treated, and what role i
 
 ## 5. Sketch before styling everything
 
-For substantial pages, compare 2–3 low-cost layout ideas before committing. ASCII wireframes or short spatial descriptions are enough.
+For substantial pages, compare 2â€“3 low-cost layout ideas before committing. ASCII wireframes or short spatial descriptions are enough.
 
 Judge each by:
 
@@ -130,7 +130,7 @@ Before implementation, challenge the direction with these tests.
 If the logo, product name, and accent color were replaced by a competitor's, would the page still make equal sense? If yes, the design is too generic. Strengthen subject-specific structure, imagery, copy, or interaction.
 
 ### Template Compression Test
-Can the page be summarized as “badge + centered headline + two buttons + floating mockup + three cards + testimonials + CTA” without losing anything important? If yes, rethink the composition.
+Can the page be summarized as â€œbadge + centered headline + two buttons + floating mockup + three cards + testimonials + CTAâ€ without losing anything important? If yes, rethink the composition.
 
 ### Signature Test
 Can you name the one thing a user may remember visually after leaving? If not, the page lacks a focal idea.
@@ -146,7 +146,7 @@ Read `references/anti-ai-patterns.md` for recurring failure modes.
 ## 7. Build with specialists in the right role
 
 ### UI/UX knowledge tools
-Use them to answer targeted questions about accessibility, interaction, forms, responsive behavior, typography, color, charts, or platform conventions. Do not outsource the art direction to a generated “design system” unless the user explicitly wants that.
+Use them to answer targeted questions about accessibility, interaction, forms, responsive behavior, typography, color, charts, or platform conventions. Do not outsource the art direction to a generated â€œdesign systemâ€ unless the user explicitly wants that.
 
 ### Style libraries
 Use at most one primary style vocabulary at a time, and only when it sharpens a direction already justified by the brief. Treat it as vocabulary, not identity.

@@ -1,13 +1,13 @@
 ---
 name: design-loop
-description: Repeatedly renders and critiques an interface against the brief, project system, and a real craft bar. Use when the user asks for /design-loop, critic loop, polish loop, repeated refinement, or explicit comparison against a reference.
+description: Renders and critiques UI against the brief, design system, and a real craft bar. Use for critic loops, repeated polish, or explicit comparison against a reference.
 ---
 
 # Design Loop
 
 Use this after the product direction is sufficiently understood. The loop is for craft convergence, not for postponing unresolved product decisions.
 
-## Phase 1 — Resolve inputs
+## Phase 1 â€” Resolve inputs
 
 Recover answers from the prompt, repository, current conversation, and existing artifacts before asking anything.
 
@@ -21,7 +21,7 @@ Ask only for a genuinely missing blocker. If the user supplied a vague reference
 
 Do not build yet.
 
-## Phase 2 — Preflight
+## Phase 2 â€” Preflight
 
 Confirm what each critic can actually inspect.
 
@@ -32,29 +32,29 @@ Confirm what each critic can actually inspect.
 
 Report missing visibility plainly. Never pretend a critic saw something it could not inspect.
 
-## Phase 3 — Establish the bar
+## Phase 3 â€” Establish the bar
 
 If a `design-teardown` exists for the reference, use it as the strongest evidence source. Preserve the distinction between measured, observed, and inferred findings.
 
-Otherwise inspect the reference and extract 5–7 mechanisms that a critic can verify visually. Prefer mechanisms such as hierarchy, density, type scale, media behavior, motion sequencing, whitespace, navigation behavior, or component rhythm over adjectives.
+Otherwise inspect the reference and extract 5â€“7 mechanisms that a critic can verify visually. Prefer mechanisms such as hierarchy, density, type scale, media behavior, motion sequencing, whitespace, navigation behavior, or component rhythm over adjectives.
 
 Create `bar.md` with:
 
 - the reference and exact page/state;
-- 5–7 observable craft mechanisms;
+- 5â€“7 observable craft mechanisms;
 - any measured values that actually matter;
 - what must transfer as a standard of craft;
 - what must NOT be copied literally.
 
 Show the bar when the user has asked to collaborate on the comparison; otherwise keep it concise and proceed.
 
-## Phase 4 — Split the work
+## Phase 4 â€” Split the work
 
-Break the scope into the smallest independently judgeable pieces. Usually 2–4 pieces are enough. Good examples: hero/navigation, primary content/story section, conversion section, responsive/mobile behavior.
+Break the scope into the smallest independently judgeable pieces. Usually 2â€“4 pieces are enough. Good examples: hero/navigation, primary content/story section, conversion section, responsive/mobile behavior.
 
 Avoid creating pieces for every component; the loop cost grows multiplicatively.
 
-## Phase 5 — Build and render
+## Phase 5 â€” Build and render
 
 For each piece:
 
@@ -64,7 +64,7 @@ For each piece:
 
 Critics judge rendered results, not implementation intent. Code may be inspected later to diagnose a failure, never as the primary evidence of visual quality.
 
-## Phase 6 — Independent critics
+## Phase 6 â€” Independent critics
 
 Use separate fresh-context critics/subagents when the environment supports them. If not, simulate separate review passes and withhold build rationale from the craft judgment.
 
@@ -95,7 +95,7 @@ Compare hierarchy, composition, typography, media treatment, spacing, rhythm, in
 
 Verdict: PASS or FAIL. On failure, name the single biggest visible gap.
 
-## Phase 7 — Fix the biggest gaps
+## Phase 7 â€” Fix the biggest gaps
 
 A failure returns to the builder with the critic's largest gap. Fix structural issues before cosmetic ones.
 
@@ -111,7 +111,7 @@ There is no mandatory round count. Exit when:
 - the user stops the loop; or
 - a stated checkpoint/ceiling is reached, in which case report current state and remaining gaps before continuing.
 
-Do not claim that our work is objectively “better than” a world-class reference. The useful standard is that no material craft gap relevant to our brief remains unexplained or unfixed.
+Do not claim that our work is objectively â€œbetter thanâ€ a world-class reference. The useful standard is that no material craft gap relevant to our brief remains unexplained or unfixed.
 
 ## Progress
 
