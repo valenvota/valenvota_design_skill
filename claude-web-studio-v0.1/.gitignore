@@ -1,9 +1,0 @@
-.DS_Store
-node_modules/
-.env
-.env.*
-
-# Keep captured third-party reference assets out of the public repo.
-research/
-teardowns/
-real-assets/
