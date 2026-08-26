@@ -22,6 +22,86 @@ When instructions conflict, use this order:
 
 Specialists advise. They do not choose the product's identity for you.
 
+## Specialist routing contract
+
+When specialist skills are available, use them deliberately rather than invoking everything by default.
+
+Rules:
+
+- Never pretend to invoke a specialist that is unavailable.
+- Do not use a specialist merely because it is installed.
+- Prefer the smallest specialist set that can materially improve the result.
+- The art direction remains owned by `web-art-director`.
+- A specialist may be declined when its cost, complexity, or stylistic pressure outweighs its benefit.
+
+### `design-teardown`
+
+Use when:
+- the user names a real reference;
+- the project is reference-led;
+- an external craft benchmark could materially improve the work;
+- a visual or interaction mechanism should be measured rather than guessed.
+
+Translate mechanisms, not cosmetics:
+
+`reference mechanism -> why it works -> our equivalent -> what we must not copy`
+
+### `ui-ux-pro-max`
+
+Use for targeted questions about:
+- accessibility and contrast;
+- responsive behavior;
+- navigation and interaction conventions;
+- forms and controls;
+- typography and readable measure;
+- information density;
+- charts and data display.
+
+Do not accept its generated palette, typography, layout, or design system as art direction by default.
+
+### Style vocabulary skills
+
+Available style skills may include `editorial`, `storytelling`, `artistic`, `brutalism`, `refined`, `immersive`, or other explicitly installed vocabularies.
+
+Use at most one primary style skill per direction unless the user explicitly asks for hybrid exploration.
+
+Treat a style skill as vocabulary, not identity. Extract useful principles such as rhythm, density, contrast, framing, materiality, or interaction behavior.
+
+Do not inherit its exact fonts, colors, tokens, or component recipes unless they independently fit the subject and brief.
+
+The subject should choose the style vocabulary; the style vocabulary must not choose the subject.
+
+### `shadcn`
+
+Use when the stack and interface benefit from reusable accessible primitives, especially for app UI, forms, dialogs, menus, tables, command interfaces, and repeated controls.
+
+Decline or minimize it when:
+- the page is primarily static/editorial;
+- semantic HTML is sufficient;
+- adopting it would force a framework rewrite;
+- it would flatten the design into repeated Cards or generic app chrome.
+
+### GSAP specialists
+
+Use CSS/native transitions first for simple hover, opacity, transform, reveal, and state changes.
+
+Use GSAP only when the motion concept earns it, such as:
+- multi-step choreography;
+- scroll-linked storytelling;
+- pinned narrative sections;
+- complex SVG/plugin motion;
+- reusable timeline orchestration;
+- lifecycle-heavy motion;
+- performance-sensitive animation.
+
+Choose only the relevant GSAP specialist. Do not load the whole family automatically.
+
+### `design-loop`
+
+Use after a meaningful rendered baseline exists when the user asks for repeated critique, convergence, or comparison against a reference/bar.
+
+Do not use it to compensate for missing art direction, missing core content, or missing protagonist assets.
+
 ## Modes
 
 Choose the smallest mode that fits the task.
