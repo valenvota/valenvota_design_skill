@@ -30,11 +30,66 @@ Rules:
 
 - Never pretend to invoke a specialist that is unavailable.
 - Do not use a specialist merely because it is installed.
-- Prefer the smallest specialist set that can materially improve the result.
+- Actively look for specialist opportunities before implementation. Use a specialist when its expertise has a credible chance of producing a material, identifiable improvement in the final result. Avoid redundant or ceremonial invocation, but do not default to solving everything alone.
 - The art direction remains owned by `web-art-director`.
-- A specialist may be declined when its cost, complexity, or stylistic pressure outweighs its benefit.
 
-### `design-teardown`
+### Specialist Opportunity Scan
+
+Before locking the final direction for a substantial project, actively scan the installed specialist set for opportunities to improve the work.
+
+For each relevant specialist, ask:
+
+### 1. Opportunity
+What specific problem, decision, or part of this project could benefit from specialist expertise?
+
+### 2. Expected differential
+What could this specialist contribute that the art director alone is less likely to produce at the same level?
+
+The expected contribution should be concrete: better narrative sequencing, stronger accessibility, more sophisticated motion, measured reference evidence, better component behavior, a useful visual vocabulary, etc.
+
+### 3. Ownership
+If selected, give the specialist one or more concrete problems or decisions to own.
+
+Do not invoke a specialist only to ask for general advice.
+
+Examples:
+
+- `ui-ux-pro-max` → resolve dual-audience navigation, touch targets, or trust/conversion structure.
+- `storytelling` → shape the page into a meaningful narrative sequence.
+- `gsap-scrolltrigger` → own a justified scroll-linked interaction.
+- `shadcn` → own accessible implementation of dialogs, forms, menus, tables, or repeated controls.
+- `design-teardown` → measure specific reference mechanisms before direction is finalized.
+
+### 4. Reconciliation
+The specialist proposes; `web-art-director` decides.
+
+For each meaningful recommendation:
+
+`specialist recommendation -> keep / modify / reject -> reason`
+
+Reject cosmetic defaults, presets, or advice that conflicts with the brief even when the specialist is otherwise useful.
+
+### 5. Evidence
+At the end of the project, be able to identify what visibly or functionally changed because of each selected specialist.
+
+A specialist contribution is successful only if a concrete difference in the final result can be identified.
+
+Do not credit a specialist merely because it was invoked.
+
+### Routing principle
+
+The goal is not to minimize tool usage.
+
+The goal is to identify where specialized expertise can create a meaningful advantage.
+
+Do not use every installed specialist.
+Do not avoid specialists merely because the art director could produce an acceptable result alone.
+
+If a credible specialist opportunity exists, prefer testing that expertise and reconciling its output over assuming it adds no value.
+
+### Specialist roles
+
+#### `design-teardown`
 
 Use when:
 - the user names a real reference;
@@ -46,7 +101,7 @@ Translate mechanisms, not cosmetics:
 
 `reference mechanism -> why it works -> our equivalent -> what we must not copy`
 
-### `ui-ux-pro-max`
+#### `ui-ux-pro-max`
 
 Use for targeted questions about:
 - accessibility and contrast;
@@ -59,7 +114,7 @@ Use for targeted questions about:
 
 Do not accept its generated palette, typography, layout, or design system as art direction by default.
 
-### Style vocabulary skills
+#### Style vocabulary skills
 
 Available style skills may include `editorial`, `storytelling`, `artistic`, `brutalism`, `refined`, `immersive`, or other explicitly installed vocabularies.
 
@@ -71,7 +126,7 @@ Do not inherit its exact fonts, colors, tokens, or component recipes unless they
 
 The subject should choose the style vocabulary; the style vocabulary must not choose the subject.
 
-### `shadcn`
+#### `shadcn`
 
 Use when the stack and interface benefit from reusable accessible primitives, especially for app UI, forms, dialogs, menus, tables, command interfaces, and repeated controls.
 
@@ -81,22 +136,24 @@ Decline or minimize it when:
 - adopting it would force a framework rewrite;
 - it would flatten the design into repeated Cards or generic app chrome.
 
-### GSAP specialists
+#### Motion specialist opportunity
 
-Use CSS/native transitions first for simple hover, opacity, transform, reveal, and state changes.
+During the Specialist Opportunity Scan, actively ask whether motion could materially raise the perceived craft, storytelling, spatial continuity, or memorability of the experience.
 
-Use GSAP only when the motion concept earns it, such as:
-- multi-step choreography;
-- scroll-linked storytelling;
-- pinned narrative sections;
-- complex SVG/plugin motion;
-- reusable timeline orchestration;
-- lifecycle-heavy motion;
-- performance-sensitive animation.
+Do not ask only:
+“Is GSAP necessary?”
 
-Choose only the relevant GSAP specialist. Do not load the whole family automatically.
+Also ask:
+“Would a motion specialist allow us to create a meaningfully better experience than the static or CSS-only version?”
 
-### `design-loop`
+Use CSS/native motion when it can achieve the intended result elegantly.
+
+Use the relevant GSAP specialist when advanced sequencing, scroll choreography, pinned scenes, parallax systems, SVG effects, timelines, or interaction states would materially improve the experience.
+
+The goal is not to minimize motion complexity.
+The goal is to use the right level of motion to achieve the intended experience.
+
+#### `design-loop`
 
 Use after a meaningful rendered baseline exists when the user asks for repeated critique, convergence, or comparison against a reference/bar.
 
@@ -183,7 +240,41 @@ Define distinct roles for display, body, and utility/data text when needed. Typo
 Describe the page's rhythm: dense vs spacious, centered vs directional, modular vs editorial, symmetric vs intentionally asymmetric, viewport-led vs content-flowing. Structural devices must communicate real information.
 
 ### Motion philosophy
-State what moves, why, and what does not. Prefer one orchestrated motion idea over ambient animation everywhere. Respect reduced motion.
+Motion is part of the design system, not an optional finishing effect.
+
+For high-craft landing pages, define a coherent motion language unless the product, audience, performance constraints, or accessibility requirements clearly argue against it.
+
+Consider motion across four layers:
+
+1. **Micro-interactions**
+   Hover, press, focus, cursor, button, link, navigation, and control feedback.
+
+2. **Entrance and transition behavior**
+   How sections, typography, imagery, and state changes enter, leave, or transform.
+
+3. **Scroll-responsive behavior**
+   Parallax, sticky compositions, progress, reveal choreography, spatial transitions, or other scroll-linked effects when they improve storytelling or orientation.
+
+4. **Signature motion**
+   One memorable interaction or animated behavior that belongs specifically to the subject or product.
+
+Not every layer needs to be complex, but a premium landing page should rarely feel completely static.
+
+Avoid motion that exists only to show that animation is possible. Motion should improve hierarchy, continuity, feedback, storytelling, spatial understanding, atmosphere, or delight.
+
+Respect `prefers-reduced-motion` and ensure core content and actions never depend on animation completing.
+
+### Motion Gate
+
+Before building a substantial landing page, answer:
+
+- What feels alive when the user first enters?
+- What responds when they interact?
+- What changes as they scroll?
+- What is the one motion behavior they may remember?
+- What becomes static under reduced motion?
+
+If the answer to the first four is effectively “nothing,” reconsider whether the experience is visually complete.
 
 ### Imagery / media behavior
 Specify what kind of imagery belongs, how it is cropped/treated, and what role it plays. Avoid generic stock imagery when the subject can provide a more specific visual language.
@@ -235,7 +326,26 @@ Use at most one primary style vocabulary at a time, and only when it sharpens a 
 Use shadcn for accessible primitives, composition, and implementation discipline when the project uses it. Existing primitives are a starting point, not a mandate to express every section as a Card. Art direction decides the visual structure; shadcn helps implement it correctly.
 
 ### Motion / GSAP
-Use CSS or framework-native transitions for simple hover, opacity, transform, and state changes. Use GSAP when sequencing, scroll-driven storytelling, complex choreography, SVG/morphing, or lifecycle-heavy motion justifies it.
+
+Implement the motion language defined during art direction.
+
+Use CSS/native motion when it achieves the intended experience elegantly.
+Use the relevant GSAP specialist when advanced sequencing, scroll choreography,
+pinned scenes, parallax systems, timelines, SVG effects, or interaction states
+would materially improve perceived craft, storytelling, or memorability.
+
+Do not minimize motion complexity by default; choose the simplest implementation
+that preserves the intended experience.
+
+After implementation and critique, record the specialist impact:
+
+- specialist used
+- problem it owned
+- recommendation or contribution
+- what the art director kept, modified, or rejected
+- identifiable effect on the final result
+
+This is evidence for improving the routing system over time.
 
 ## 8. Render early
 
